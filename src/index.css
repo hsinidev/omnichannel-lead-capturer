@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #050a0e;
+    color: #f8fafc;
+  }
+  
+  code, pre {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom Teal Slate Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #050a0e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2f40;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #0d9488;
+}
+
+/* Speed-to-lead Golden Window Glow Animation */
+@keyframes golden-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+  50% { box-shadow: 0 0 12px 2px rgba(16, 185, 129, 0.8); }
+}
+
+.animate-golden-pulse {
+  animation: golden-pulse 2s infinite ease-in-out;
+}
+
+/* SLA Breach Pulse Animation */
+@keyframes breach-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.animate-breach-pulse {
+  animation: breach-pulse 1.2s infinite ease-in-out;
+}
